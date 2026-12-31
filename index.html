@@ -430,7 +430,7 @@ async function send(t, textArg) {
   const ta = document.getElementById('t-' + (t === drawerThread && textArg === undefined && document.activeElement?.id === 't-drawer' ? 'drawer' : t)) || $('#t-drawer');
   const text = (textArg ?? ta.value).trim(); if (!text) return; if (textArg === undefined) ta.value = '';
   await save(t, 'user', text);
-  if (!sample) { (THREADS[t] = THREADS[t] || []).push({ thread: t, role: 'sys', text: EXT ? 'נשמר. אענה לך כאן בבוקר, או מוקדם יותר אם תכתוב לי בצ\'אט ״תענה בדף״.' : 'נשמר. אענה לך על זה בבוקר בצ\'אט.' }); paint(t); return; }
+  if (!sample) { (THREADS[t] = THREADS[t] || []).push({ thread: t, role: 'sys', text: EXT ? WAIT : 'נשמר. אענה לך על זה בבוקר בצ\'אט.' }); paint(t); return; }
   const hist = (THREADS[t] || []).filter(m => m.role !== 'sys').slice(-10).map(m => ({ role: m.role === 'user' ? 'user' : 'assistant', content: m.text }));
   hist[hist.length - 1] = { role: 'user', content: SYS + '\n\nהנתונים בדף (JSON):\n' + JSON.stringify(ctxFor(t)).slice(0, 60000) + '\n\nהשאלה של תומר: ' + text };
   const live = { thread: t, role: 'ai', text: 'חושב...' }; (THREADS[t] = THREADS[t] || []).push(live); paint(t);
@@ -481,6 +481,21 @@ async function decrypt(b64, key) {
   return JSON.parse(new TextDecoder().decode(pt));
 }
 function lock(msg) { document.querySelector('main').style.display = 'none'; $('#fab').style.display = 'none'; $('#hello').textContent = msg; }
+const WAIT = 'נשמר. התשובה תופיע כאן תוך כרבע שעה עד חצי שעה (בין 7:00 ל-24:00), גם בלי לרענן את הדף.';
+function chatFrom(list) {
+  const T = {};
+  (list || []).forEach(c => { if (c.thread.startsWith('dec-')) return; (T[c.thread] = T[c.thread] || []).push({ thread: c.thread, role: c.role, text: c.body, at: c.at }); });
+  Object.keys(T).forEach(t => { const ms = T[t]; if (ms[ms.length - 1].role === 'user') ms.push({ thread: t, role: 'sys', text: WAIT }); });
+  return T;
+}
+async function refreshChat() {
+  if (document.hidden) return;
+  try {
+    const r = await rpc('board_get', { p_key: KEY });
+    const T = chatFrom(r.chat);
+    Object.keys(T).forEach(t => { const n = a => (a || []).filter(m => m.role !== 'sys').length; if (n(T[t]) !== n(THREADS[t])) { THREADS[t] = T[t]; paint(t); } });
+  } catch (e) {}
+}
 async function loadExt() {
   const m = location.hash.match(/k=([A-Za-z0-9_-]+)/);
   if (m) { KEY = m[1]; try { localStorage.setItem('lamKey', KEY); } catch (e) {} history.replaceState(null, '', location.pathname); }
@@ -491,10 +506,12 @@ async function loadExt() {
     const r = await rpc('board_get', { p_key: KEY });
     DATA = await decrypt(r.blob, KEY);
     (r.chat || []).forEach(c => {
-      if (c.thread.startsWith('dec-')) { DEC[c.thread.slice(4)] = { card: c.thread.slice(4), decision: c.body, when: new Date(c.at).toLocaleString('he-IL', { dateStyle: 'short', timeStyle: 'short' }) }; return; }
-      (THREADS[c.thread] = THREADS[c.thread] || []).push({ thread: c.thread, role: c.role, text: c.body, at: c.at });
+      if (c.thread.startsWith('dec-')) DEC[c.thread.slice(4)] = { card: c.thread.slice(4), decision: c.body, when: new Date(c.at).toLocaleString('he-IL', { dateStyle: 'short', timeStyle: 'short' }) };
     });
+    Object.assign(THREADS, chatFrom(r.chat));
     start();
+    setInterval(refreshChat, 45000);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshChat(); });
   } catch (e) {
     if (e.message === 'denied') { try { localStorage.removeItem('lamKey'); } catch (x) {} lock('הקישור לא תקף. תפתח שוב את הקישור האחרון שקיבלת.'); }
     else lock('אין חיבור כרגע. תנסה לרענן עוד רגע.');
