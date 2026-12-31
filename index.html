@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lamura דף בוקר</title>
+<meta name="claude:search" content="דף בוקר של Lamura: הפסדים מהכחשות ומכרטיסים שלא עברו, סיבות הכישלון, מנויים חדשים וחידושים, תיק לכל הכחשה עם סיכום שיחה ואם אפשר היה למנוע, מצב הגבייה, וצ'אט פנימי לשאלות. בעברית, לטלפון ולמחשב.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f4,#140d18);--card:light-dark(#ffffff,#1f1625);--ink:light-dark(#22152b,#f4ecf7);--soft:light-dark(#6d5d76,#b9a9c2);--line:light-dark(#ece3dc,#33283b);--plum:#2b1838;--plum2:#3d2450;--tur:#f2a516;--turs:light-dark(#fff1d6,#3a2a0c);--red:light-dark(#d23c3c,#ff7b7b);--reds:light-dark(#fdeaea,#3a1818);--grn:light-dark(#1f8a5b,#5fd39c);--grns:light-dark(#e5f5ec,#12301f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Heebo,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;min-height:44px;padding:0 16px}
+button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--tur);outline-offset:2px}
+h1,h2,h3{margin:0;line-height:1.1}
+.top{background:var(--plum);color:#fff;padding:20px max(4vw,16px) 28px}
+.wrap{max-width:1240px;margin:0 auto}
+body.phone .wrap{max-width:430px}
+body.phone .top,body.phone main{padding-inline:16px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.seg{display:flex;background:rgba(255,255,255,.1);border-radius:14px;padding:4px;gap:4px}
+.seg button{background:transparent;color:#e9dcf0;min-height:38px;padding:0 14px;font-size:15px}
+.seg button.on{background:var(--tur);color:#2b1838;font-weight:700}
+.hello{font-size:15px;color:#d9c8e3;margin-top:18px}
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;margin-top:6px;align-items:end}
+body.phone .hero{grid-template-columns:minmax(0,1fr)}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+.big{font-size:clamp(44px,8vw,76px);font-weight:800;line-height:1;letter-spacing:-1px}
+.big small{font-size:.38em;font-weight:500;color:#d9c8e3;letter-spacing:0}
+.sub{color:#d9c8e3;font-size:15px;margin-top:6px}
+.flow{background:rgba(255,255,255,.07);border-radius:18px;padding:16px}
+.flow .r{display:grid;grid-template-columns:7.5em minmax(0,1fr) 5em;gap:10px;align-items:center;font-size:14px;margin:7px 0}
+.flow .t{height:12px;border-radius:6px;background:rgba(255,255,255,.12);overflow:hidden}
+.flow .t i{display:block;height:100%;border-radius:6px}
+.flow b{text-align:left;font-weight:700}
+main{padding:24px max(4vw,16px) 60px}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;grid-column:span 6}
+.c.w{grid-column:span 12}.c.n{grid-column:span 4}.c.e{grid-column:span 8}
+body.phone .c{grid-column:span 12!important}
+@media(max-width:900px){.c{grid-column:span 12!important}}
+.c h2{font-size:21px;font-weight:800;margin-bottom:4px}
+.why{font-size:14px;color:var(--soft);margin:0 0 14px}
+.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.m{background:var(--bg);border-radius:14px;padding:12px 14px}
+.m .l{font-size:14px;color:var(--soft)}
+.m .v{font-size:28px;font-weight:800;line-height:1.2}
+.m .d{font-size:13px}
+.m .x{font-size:13px;color:var(--soft);margin-top:4px;line-height:1.4}
+.up{color:var(--grn)}.dn{color:var(--red)}
+.todo{display:grid;gap:10px}
+.todo div{display:flex;gap:12px;align-items:center;background:var(--turs);border-radius:14px;padding:12px 14px;font-size:15px}
+.todo span.n{background:var(--tur);color:#2b1838;font-weight:800;border-radius:10px;min-width:32px;height:32px;display:grid;place-items:center}
+.rs .r{margin:12px 0}
+.rs .h{display:flex;justify-content:space-between;gap:8px;font-size:15px}
+.rs .t{height:10px;background:var(--bg);border-radius:5px;margin:6px 0 3px;overflow:hidden}
+.rs .t i{display:block;height:100%;background:var(--red);border-radius:5px}
+.rs .e{font-size:13px;color:var(--soft)}
+.case{border:1px solid var(--line);border-radius:16px;margin:12px 0;overflow:hidden}
+.case>button{width:100%;background:transparent;color:inherit;text-align:right;padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}
+.case .nm{font-weight:700;font-size:17px}
+.case .mt{font-size:13px;color:var(--soft);grid-column:1}
+.pill{font-size:13px;font-weight:700;border-radius:999px;padding:3px 10px;align-self:start;white-space:nowrap}
+.p-y{background:var(--turs);color:light-dark(#8a5a00,#ffcf70)}.p-r{background:var(--reds);color:var(--red)}.p-g{background:var(--grns);color:var(--grn)}
+.body{padding:0 16px 16px;display:none}
+.case.open .body{display:block}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+body.phone .two{grid-template-columns:minmax(0,1fr)}
+@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}}
+.lab{font-size:13px;font-weight:700;color:var(--soft);margin:12px 0 4px}
+.prev{border-radius:12px;padding:10px 12px;font-size:15px}
+.tl{border-right:3px solid var(--line);padding-right:14px;margin-right:4px}
+.tl div{position:relative;font-size:14px;padding:5px 0}
+.tl div::before{content:"";position:absolute;right:-21px;top:12px;width:11px;height:11px;border-radius:50%;background:var(--soft)}
+.tl div.ok::before{background:var(--grn)}.tl div.bad::before{background:var(--red)}.tl div.nx{color:var(--soft)}.tl div.nx::before{background:var(--line)}
+.tl em{font-style:normal;color:var(--soft);font-size:13px;margin-left:6px}
+.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.b1{background:var(--plum);color:#fff;font-weight:700}
+:root[data-theme=dark] .b1{background:var(--tur);color:#2b1838}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .b1{background:var(--tur);color:#2b1838}}
+.b2{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.chat{background:var(--bg);border-radius:14px;padding:10px;margin-top:12px}
+.msgs{display:grid;gap:6px;max-height:260px;overflow-y:auto;margin-bottom:8px}
+.msgs p{margin:0;padding:8px 12px;border-radius:14px;font-size:15px;max-width:88%}
+.msgs .me{background:var(--plum);color:#fff;justify-self:start}
+.msgs .ai{background:var(--card);border:1px solid var(--line);justify-self:end}
+.cin{display:flex;gap:8px}
+.cin textarea{flex:1;font:inherit;font-size:16px;border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--card);color:var(--ink);resize:none;min-height:44px}
+.fun .r{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3.5em;gap:10px;align-items:center;margin:9px 0;font-size:14px}
+.fun .t{height:22px;background:var(--bg);border-radius:6px;overflow:hidden}
+.fun .t i{display:block;height:100%;background:var(--tur);border-radius:6px}
+.ins{display:grid;gap:10px}
+.ins div{border-radius:14px;background:var(--bg);padding:12px 14px;font-size:15px}
+.ins b{display:block}
+.note{font-size:13px;color:var(--soft);text-align:center;margin-top:20px}
+.gauge{height:14px;border-radius:7px;background:var(--bg);position:relative;margin:10px 0 4px;overflow:hidden}
+.gauge i{position:absolute;inset-block:0;right:0;border-radius:7px}
+.gl{display:flex;justify-content:space-between;font-size:13px;color:var(--soft)}
+@media(prefers-reduced-motion:no-preference){.flow .t i,.rs .t i,.fun .t i{transition:width .4s}}
+</style>
+<style>
+.ask{background:transparent;color:var(--soft);border:1px solid var(--line);min-height:36px;font-size:14px;padding:0 12px;border-radius:999px;white-space:nowrap}
+.ask:hover{color:var(--ink);border-color:var(--soft)}
+.hd{display:flex;justify-content:space-between;align-items:start;gap:10px}
+.top .ask{color:#e9dcf0;border-color:rgba(255,255,255,.25)}
+.spark{display:flex;align-items:end;gap:2px;height:46px;margin-top:8px}
+.spark i{flex:1;background:var(--tur);border-radius:2px 2px 0 0;min-height:1px;opacity:.85}
+.spark i.z{background:var(--line)}
+.msgs .ai{white-space:pre-wrap}
+.msgs .sys{font-size:13px;color:var(--soft);justify-self:center;background:transparent}
+.drawer{position:fixed;inset-block:0;left:0;width:min(440px,100vw);background:var(--card);border-right:1px solid var(--line);box-shadow:0 0 40px rgba(0,0,0,.25);transform:translateX(-105%);transition:transform .25s;z-index:20;display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.drawer header{padding:16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:8px}
+.drawer header b{font-size:18px}
+.drawer .msgs{flex:1;max-height:none;padding:14px;margin:0}
+.drawer .cin{padding:12px;border-top:1px solid var(--line)}
+.fab{position:fixed;bottom:18px;left:18px;z-index:15;background:var(--tur);color:#2b1838;font-weight:800;border-radius:999px;min-height:54px;padding:0 22px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.chips button{min-height:34px;font-size:13px;background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:0 12px}
+.drawer .chips{padding:0 14px}
+.flt{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.flt button{min-height:36px;font-size:14px;background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.flt button.on{background:var(--plum);color:#fff;border-color:var(--plum)}
+.dec{font-size:14px;margin-top:10px;padding:8px 12px;border-radius:10px;background:var(--bg)}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl td,.tbl th{padding:7px 6px;border-bottom:1px solid var(--line);text-align:right}
+.tbl th{color:var(--soft);font-weight:500}
+.empty{font-size:15px;color:var(--soft);background:var(--bg);border-radius:12px;padding:14px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <div class="bar">
+  <div><h1 style="font-size:24px">Lamura · דף בוקר</h1><div style="font-size:13px;color:#d9c8e3" id="upd"></div></div>
+  <div class="bar">
+   <div class="seg" id="per"><button data-p="1">אתמול</button><button data-p="7" class="on">7 ימים</button><button data-p="30">30 יום</button></div>
+   <div class="seg" id="dev"><button data-d="phone">📱 טלפון</button><button data-d="pc">💻 מחשב</button></div>
+  </div>
+ </div>
+ <div class="hello" id="hello"></div>
+ <div class="hero">
+  <div><div class="big" id="loss"></div><div class="sub" id="losssub"></div></div>
+  <div class="flow" id="flow"></div>
+ </div>
+</div></header>
+
+<main><div class="wrap grid">
+<section class="c w"><div class="hd"><h2>מחכה לך היום</h2><button class="ask" data-ask="todo">💬 לשאול</button></div><p class="why">מה שאני לא עושה בלי אישור שלך.</p><div class="todo" id="todo"></div></section>
+
+<section class="c e"><div class="hd"><h2>הכסף</h2><button class="ask" data-ask="money">💬 לשאול על זה</button></div><p class="why">בשקלים, לתקופה שבחרת למעלה. החץ משווה לתקופה הקודמת באותו אורך.</p><div class="k" id="money"></div><div class="lab">איך משפרים</div><div class="ins" id="moneyFix"></div></section>
+
+<section class="c n"><div class="hd"><h2>שיעור ההכחשות</h2><button class="ask" data-ask="rate">💬</button></div><p class="why">מעל 1% ויזה ומאסטרקארד מתחילות לקנוס, ואפשר לאבד את סטרייפ.</p><div id="rate"></div></section>
+<section class="c w"><div class="hd"><h2>למה השיעור גבוה אם יש צ׳ארג׳בלאסט?</h2><button class="ask" data-ask="rate">💬 לשאול על זה</button></div><div class="ins" id="rateWhy"></div></section>
+
+<section class="c w"><div class="hd"><h2>חודש מול חודש</h2><button class="ask" data-ask="month">💬 לשאול על זה</button></div><p class="why">כל חודש מול הקודם. דצמבר נספר עד אתמול, ועמודת ״שינוי״ משווה לפי קצב של חודש שלם.</p><div style="overflow-x:auto"><table class="tbl" id="mon"></table></div><div class="ins" id="monIns" style="margin-top:12px"></div></section>
+
+<section class="c w"><div class="hd"><h2>מנויים</h2><button class="ask" data-ask="subs">💬 לשאול על זה</button></div><p class="why">מנוי חדש = החיוב הראשון במנוי. חידוש = החיוב החודשי של מנוי קיים. הכול מסטרייפ.</p><div class="k" id="subs"></div><div class="lab">מנויים חדשים ביום, 30 יום אחרונים</div><div class="spark" id="spk"></div><div class="lab">איך משפרים</div><div class="ins" id="subsFix"></div></section>
+
+<section class="c"><div class="hd"><h2>למה כרטיסים לא עברו</h2><button class="ask" data-ask="dec">💬</button></div><p class="why">חידוש שנכשל נספר פעם אחת, גם אם ניסו לחייב כמה ימים. ״חזר״ = עבר בניסיון חוזר תוך 21 יום.</p><div class="rs" id="dec"></div><div class="lab">איך משפרים</div><div class="ins" id="decFix"></div></section>
+
+<section class="c"><div class="hd"><h2>הגבייה</h2><button class="ask" data-ask="col">💬</button></div><p class="why">רק מכחישות שהפסדנו ולא קיבלו החזר, ורק על הכחשה שקדמה לבקשת ביטול.</p><div id="col"></div><div class="lab">איך משפרים</div><div class="ins" id="colFix"></div></section>
+
+<section class="c w"><div class="hd"><h2>תיק לכל הכחשה</h2><button class="ask" data-ask="cases">💬 לשאול על כל התיקים</button></div><p class="why">מאז 1/10. לוחצים על לקוחה כדי לראות מה קרה, אם היה אפשר למנוע, מה עם הגבייה, ולכתוב לי עליה.</p>
+ <div class="flt" id="flt"><button data-f="all" class="on">הכול</button><button data-f="col">לגבייה</button><button data-f="prev">היה אפשר למנוע</button><button data-f="loss">הפסד בלי החזר</button></div>
+ <div id="cases"></div></section>
+
+<section class="c w"><div class="hd"><h2>מה הייתי עושה עכשיו</h2><button class="ask" data-ask="ins">💬</button></div><p class="why">מסקנות מהנתונים, עם כמה כסף כל אחת שווה. כלום מזה לא מופעל בלי אישור שלך.</p><div class="ins" id="ins"></div></section>
+
+<section class="c w"><h2>צ'אט כללי</h2><p class="why">שואלים כאן כל דבר. התשובה מגיעה מיד, לפי הנתונים בדף. מה שצריך בדיקה עמוקה (שיחה בדונדי, הזמנה בשופיפיי) אני בודק ועונה בבוקר.</p>
+ <div class="chat"><div class="chips" id="chipsG"></div><div class="msgs" id="m-general"></div><div class="cin"><textarea id="t-general" rows="1" placeholder="לכתוב לי..."></textarea><button class="b1" data-send="general">שליחה</button></div></div></section>
+
+<p class="note c w" style="border:0;background:transparent" id="foot"></p>
+</div></main>
+
+<button class="fab" id="fab">💬 לכתוב לי</button>
+<aside class="drawer" id="drw" aria-label="צ'אט">
+ <header><b id="dtitle">צ'אט</b><button class="b2" id="dclose" aria-label="סגירה">✕</button></header>
+ <div class="chips" id="dchips"></div>
+ <div class="msgs" id="m-drawer"></div>
+ <div class="cin"><textarea id="t-drawer" rows="2" placeholder="לכתוב לי..."></textarea><button class="b1" data-send="drawer">שליחה</button></div>
+</aside>
+
+<script>
+let DATA = null; const EXT = true;
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nis = v => '₪' + Math.round(v || 0).toLocaleString('he-IL');
+const num = v => Math.round(v || 0).toLocaleString('he-IL');
+const pct = (a, b) => b ? (a / b * 100).toFixed(1) + '%' : '—';
+const fdate = d => { const [y, m, dd] = d.split('-'); return +dd + '/' + +m; };
+
+// תצוגה: טלפון או מחשב
+function setDev(d) { document.body.classList.toggle('phone', d === 'phone'); document.querySelectorAll('#dev button').forEach(b => b.classList.toggle('on', b.dataset.d === d)); try { localStorage.setItem('lamDev', d); } catch (e) {} }
+let dev = 'pc'; try { dev = localStorage.getItem('lamDev') || (innerWidth < 700 ? 'phone' : 'pc'); } catch (e) {}
+setDev(dev);
+document.querySelectorAll('#dev button').forEach(b => b.onclick = () => setDev(b.dataset.d));
+
+// ימים: היום עצמו חלקי (הנתונים של סטרייפ מתעדכנים באיחור של כשעתיים), אז התקופה נגמרת אתמול
+let days = DATA ? DATA.days.slice(0, -1) : [];
+function sum(arr, k) { return arr.reduce((s, x) => s + (x[k] || 0), 0); }
+function range(n, back = 0) { return days.slice(Math.max(0, days.length - n * (back + 1)), days.length - n * back); }
+function stats(arr) {
+  const r = { new_subs: sum(arr, 'new_subs'), new_rev: sum(arr, 'new_rev'), renew_ok: sum(arr, 'renew_ok'), renew_rev: sum(arr, 'renew_rev'), fail_new: sum(arr, 'fail_new'), fail_amt: sum(arr, 'fail_amt'), recovered: sum(arr, 'recovered'), recovered_amt: sum(arr, 'recovered_amt'), disp_lost_amt: sum(arr, 'disp_lost_amt'), disp_lost: sum(arr, 'disp_lost'), auto_refund: sum(arr, 'auto_refund'), auto_refund_amt: sum(arr, 'auto_refund_amt'), disp_open: sum(arr, 'disp_open'), disp_open_amt: sum(arr, 'disp_open_amt'), refunds: sum(arr, 'refunds'), refund_amt: sum(arr, 'refund_amt'), disputes: sum(arr, 'disputes'), collected_amt: sum(arr, 'collected_amt'), one_time: sum(arr, 'one_time') };
+  r.fail_net = Math.max(0, r.fail_amt - r.recovered_amt);
+  r.loss = r.fail_net + r.disp_lost_amt + r.auto_refund_amt + r.refund_amt;
+  r.why = {}; r.whyAmt = {}; r.whyRec = {};
+  arr.forEach(x => Object.keys(x).forEach(k => { if (k.startsWith('why:')) r.why[k.slice(4)] = (r.why[k.slice(4)] || 0) + x[k]; if (k.startsWith('whyamt:')) r.whyAmt[k.slice(7)] = (r.whyAmt[k.slice(7)] || 0) + x[k]; if (k.startsWith('why_rec:')) r.whyRec[k.slice(8)] = (r.whyRec[k.slice(8)] || 0) + x[k]; }));
+  return r;
+}
+let P = 7;
+const PNAME = { 1: 'אתמול', 7: '7 הימים האחרונים', 30: '30 הימים האחרונים' };
+
+function delta(a, b, goodUp) {
+  if (!b && !a) return '<span class="d" style="color:var(--soft)">כמו קודם</span>';
+  if (!b) return '<span class="d" style="color:var(--soft)">לא היה בתקופה הקודמת</span>';
+  const p = Math.round((a - b) / b * 100); const up = p >= 0; const good = goodUp ? up : !up;
+  return `<span class="d ${good ? 'up' : 'dn'}">${up ? '▲' : '▼'} ${Math.abs(p)}% מול ${esc(b < 50 ? num(b) : nis(b))}</span>`;
+}
+function metric(l, v, d, x) { return `<div class="m"><div class="l">${esc(l)}</div><div class="v">${v}</div>${d || ''}<div class="x">${esc(x)}</div></div>`; }
+
+function render() {
+  const cur = stats(range(P)), prv = stats(range(P, 1));
+  const first = range(P)[0]?.d, last = range(P).slice(-1)[0]?.d;
+  $('#upd').textContent = 'עודכן ' + DATA.updated + ' · נתוני סטרייפ עד אתמול';
+  $('#hello').textContent = PNAME[P] + (first ? ` (${fdate(first)}${first !== last ? '-' + fdate(last) : ''})` : '');
+  $('#loss').innerHTML = nis(cur.loss) + ' <small>הלכו לאיבוד</small>';
+  $('#losssub').textContent = `כרטיסים שלא עברו ולא חזרו ${nis(cur.fail_net)} · הכחשות ${nis(cur.disp_lost_amt + cur.auto_refund_amt)} · החזרים ${nis(cur.refund_amt)}. מול ${nis(prv.loss)} בתקופה הקודמת.`;
+  const mx = Math.max(cur.renew_rev + cur.new_rev, 1);
+  const fl = [['נכנס מחידושים', cur.renew_rev, '#5fd39c'], ['נכנס ממנויים חדשים', cur.new_rev, '#5fd39c'], ['כרטיסים שנכשלו', cur.fail_amt, '#ff7b7b'], ['חזר בניסיון חוזר', cur.recovered_amt, '#f2a516'], ['הכחשות', cur.disp_lost_amt + cur.auto_refund_amt, '#ff7b7b'], ['החזרים', cur.refund_amt, '#ff7b7b']];
+  $('#flow').innerHTML = fl.map(([l, v, c]) => `<div class="r"><span>${esc(l)}</span><span class="t"><i style="width:${Math.min(100, v / mx * 100)}%;background:${c}"></i></span><b>${nis(v)}</b></div>`).join('');
+
+  $('#money').innerHTML = [
+    metric('כרטיסים שנכשלו ולא חזרו', nis(cur.fail_net), delta(cur.fail_net, prv.fail_net, false), `${num(cur.fail_new)} חידושים נכשלו, ${num(cur.recovered)} חזרו. ההפרש הוא כסף שלא נכנס.`),
+    metric('הכחשות שהפסדנו', nis(cur.disp_lost_amt), delta(cur.disp_lost_amt, prv.disp_lost_amt, false), `${num(cur.disp_lost)} הכחשות שהבנק החזיר ללקוחה, בלי עמלת ההכחשה.`),
+    metric('הכחשות שנסגרו בהחזר אוטומטי', nis(cur.auto_refund_amt), delta(cur.auto_refund_amt, prv.auto_refund_amt, false), `${num(cur.auto_refund)} הכחשות שצ׳ארג׳בלאסט סגר בהחזר. לא נספרות מול הבנק, אבל הכסף חזר ללקוחה.`),
+    metric('החזרים מהשירות', nis(cur.refund_amt), delta(cur.refund_amt, prv.refund_amt, false), `${num(cur.refunds)} החזרים שנעשו בסטרייפ, כולל החזרים שנעשו בגלל התראות על הכחשה. שורה נפרדת לפי ההחלטה.`),
+    metric('הכחשות בבירור בבנק', nis(cur.disp_open_amt), '', `${num(cur.disp_open)} תיקים שעוד לא נסגרו. לא נספרים בהפסד עד שייסגרו.`),
+    metric('נגבה במערכת הגבייה', nis(cur.collected_amt), '', 'כסף שמכחישות שילמו בקישור. המערכת עוד לא שלחה הודעות, לכן אפס.'),
+  ].join('');
+
+  const R = DATA.rate; const rv = R.stripe ?? 0; const col = rv > 1 ? 'var(--red)' : rv > .7 ? 'var(--tur)' : 'var(--grn)';
+  $('#rate').innerHTML = `<div class="big" style="font-size:48px;color:${col}">${rv.toFixed(2)}%</div>
+   <div class="gauge"><i style="width:${Math.min(100, rv / 2 * 100)}%;background:${col}"></i></div><div class="gl"><span>0%</span><span>1% הגבול</span><span>2%</span></div>
+   <p class="why" style="margin-top:10px">${num(R.stripe_n)} הכחשות מתוך ${num(R.charges_n)} חיובים שעברו ב-30 יום, כולל אלה שנסגרו בהחזר אוטומטי. בלי הסגורות: ${(R.real ?? 0).toFixed(2)}% (${num(R.real_n)}). הרשתות סופרות לפי תאריך הפתיחה בבנק, אז המספר שלהן יכול לזוז מעט.</p>`;
+
+  const att = cur.renew_ok + cur.fail_new;
+  $('#subs').innerHTML = [
+    metric('מנויים חדשים', num(cur.new_subs), delta(cur.new_subs, prv.new_subs, true), `הזמנות ראשונות במנוי, ${nis(cur.new_rev)}.`),
+    metric('חידושים שעברו', num(cur.renew_ok), delta(cur.renew_ok, prv.renew_ok, true), `${nis(cur.renew_rev)} מחיובים חודשיים.`),
+    metric('אחוז חידושים שעוברים', pct(cur.renew_ok, att), '', 'חידושים שעברו מתוך כל החידושים שניסינו לחייב, אחרי ניסיונות חוזרים.'),
+    metric('חידושים שנכשלו', num(cur.fail_new), delta(cur.fail_new, prv.fail_new, false), `${nis(cur.fail_amt)} לפני ניסיונות חוזרים.`),
+    metric('חזרו בניסיון חוזר', num(cur.recovered), '', `${nis(cur.recovered_amt)}. ${pct(cur.recovered, cur.fail_new)} מהכישלונות.`),
+    metric('הזמנות חד-פעמיות', num(cur.one_time), '', 'חיובים שלא שייכים למנוי.'),
+  ].join('');
+  const s30 = range(30); const smx = Math.max(...s30.map(x => x.new_subs || 0), 1);
+  $('#spk').innerHTML = s30.map(x => `<i class="${x.new_subs ? '' : 'z'}" style="height:${(x.new_subs || 0) / smx * 100}%" title="${esc(fdate(x.d))}: ${num(x.new_subs)}"></i>`).join('');
+
+  const ws = Object.entries(cur.why).sort((a, b) => b[1] - a[1]); const wmx = Math.max(...ws.map(w => w[1]), 1);
+  $('#dec').innerHTML = ws.length ? ws.map(([k, n]) => `<div class="r"><div class="h"><b>${esc(k)}</b><span>${num(n)} · ${nis(cur.whyAmt[k])} · חזרו ${num(cur.whyRec[k] || 0)}</span></div><div class="t"><i style="width:${n / wmx * 100}%"></i></div><div class="e">${esc(DATA.reasons[k] || '')}</div></div>`).join('') : '<div class="empty">אין חידושים שנכשלו בתקופה הזו.</div>';
+
+  renderCol(); renderTodo(); renderIns(cur); renderMonth();
+  const a30 = stats(days.slice(-30));
+  fixes('moneyFix', [
+    [`הכי הרבה כסף הולך על כרטיסים שלא עוברים (${nis(a30.fail_net)} ב-30 יום)`, 'זה יותר מכל ההכחשות וההחזרים ביחד. ההשקעה הראשונה צריכה להיות בהחזרת חיובים שנכשלו.'],
+    ['החזרים מהשירות', 'כל החזר שקרה כי לא ענו לבקשת ביטול הוא כסף שהיה נחסך במענה של יום. כדי לדעת כמה מההחזרים היו כאלה צריך את השיחות בדונדי.'],
+  ]);
+  fixes('subsFix', [
+    ['הודעה 3 ימים לפני כל חידוש', '״החבילה הבאה שלך יוצאת ב-X, אפשר לדחות או לשנות כאן.״ מוריד הכחשות של ״לא זיהיתי את החיוב״ וביטולים בכעס.'],
+    ['לבדוק את אחוז החידוש כל שבוע', 'אם הוא יורד מתחת ל-85%, הבעיה בכרטיסים ולא בלקוחות שעוזבות: לבדוק את סיבות הכישלון.'],
+  ]);
+  fixes('decFix', [
+    ['״הבנק חוסם חיוב חוזר״: הודעה ביום הכישלון עם קישור לעדכון כרטיס', 'רוב החסימות הן כרטיסי דביט של ויזה. ניסיון חוזר לא יעבור. רק כרטיס אשראי אחר יעזור, לכן הלקוחה צריכה לעדכן בעצמה.'],
+    ['״אין מספיק כסף״: לנסות שוב אחרי ה-10 בחודש', 'ניסיון ביום שהמשכורת נכנסת עובר הרבה יותר מניסיון למחרת.'],
+    ['״תקלה זמנית״: ניסיון חוזר אחרי כמה שעות', 'אלה הכי קלים, כמעט תמיד עוברים בניסיון הבא.'],
+  ]);
+  fixes('colFix', [
+    ['להתחיל לשלוח', 'כל עוד ההודעה הראשונה לא יצאה, הגבייה על אפס. חסרים הערוץ (וואטסאפ או דונדי) והאישור לתיקים.'],
+    ['הוכחת מסירה לכל תיק', 'מכחישה שמקבלת הוכחה שהחבילה הגיעה משלמת הרבה יותר. צריך את המעקב מ-HFD.'],
+  ]);
+}
+
+
+const MN = { '2026-08': 'אוגוסט', '2026-09': 'ספטמבר', '2026-10': 'אוקטובר', '2026-11': 'נובמבר', '2026-12': 'דצמבר', '2027-01': 'ינואר', '2027-02': 'פברואר' };
+function fixes(id, arr) { $('#' + id).innerHTML = arr.map(([a, b]) => `<div><b>${esc(a)}</b>${esc(b)}</div>`).join(''); }
+function monthRows() {
+  const by = {};
+  days.forEach(x => { const m = x.d.slice(0, 7); (by[m] = by[m] || []).push(x); });
+  const bm = DATA.brand_month || [];
+  return Object.keys(by).sort().map(m => {
+    const s = stats(by[m]); const n = by[m].length; const full = new Date(+m.slice(0, 4), +m.slice(5, 7), 0).getDate();
+    const ch = bm.filter(r => r.k === 'c' && r.mo === m).reduce((a, r) => a + +r.n, 0);
+    const dsp = bm.filter(r => r.k === 'd' && r.mo === m).reduce((a, r) => a + +r.n, 0) || s.disputes;
+    return { m, s, n, full, ch, dsp, real: s.disp_lost + s.disp_open, f: full / n };
+  });
+}
+function renderMonth() {
+  const rows = monthRows(); const last = rows[rows.length - 1], p = rows[rows.length - 2];
+  const L = [
+    ['מנויים חדשים', r => num(r.s.new_subs), r => r.s.new_subs, true],
+    ['חידושים שעברו', r => num(r.s.renew_ok), r => r.s.renew_ok, true],
+    ['הכנסה מחידושים', r => nis(r.s.renew_rev), r => r.s.renew_rev, true],
+    ['חידושים שנכשלו', r => num(r.s.fail_new), r => r.s.fail_new, false],
+    ['מתוכם חזרו', r => num(r.s.recovered) + ' (' + pct(r.s.recovered, r.s.fail_new) + ')', null],
+    ['כסף מכרטיסים שלא חזר', r => nis(r.s.fail_net), r => r.s.fail_net, false],
+    ['הכחשות שנפתחו', r => num(r.dsp), r => r.dsp, false],
+    ['מתוכן נסגרו בהחזר אוטומטי', r => num(r.s.auto_refund), null],
+    ['הכחשות אמיתיות', r => num(r.real), r => r.real, false],
+    ['שיעור הכחשות בסטרייפ', r => pct(r.dsp, r.ch), null],
+    ['שיעור בלי הסגורות אוטומטית', r => pct(r.real, r.ch), null],
+    ['כסף שהלך בהכחשות', r => nis(r.s.disp_lost_amt + r.s.auto_refund_amt), r => r.s.disp_lost_amt + r.s.auto_refund_amt, false],
+    ['החזרים', r => nis(r.s.refund_amt), r => r.s.refund_amt, false],
+    ['סך ההפסד', r => nis(r.s.loss), r => r.s.loss, false]];
+  $('#mon').innerHTML = `<tr><th></th>${rows.map(r => `<th>${esc(MN[r.m] || r.m)}${r.n < r.full ? ' (עד ' + r.n + ')' : ''}</th>`).join('')}<th>שינוי</th></tr>` + L.map(([l, f, v, goodUp]) => {
+    let ch = '';
+    if (v && p) { const a = v(last) * (last.n < last.full ? last.f : 1), b = v(p); if (b) { const q = Math.round((a - b) / b * 100); const good = goodUp ? q >= 0 : q <= 0; ch = `<span class="${good ? 'up' : 'dn'}">${q >= 0 ? '▲' : '▼'} ${Math.abs(q)}%</span>`; } }
+    return `<tr><td>${esc(l)}</td>${rows.map(r => `<td>${f(r)}</td>`).join('')}<td>${ch}</td></tr>`;
+  }).join('');
+  const notes = [];
+  if (p) {
+    notes.push([`הכחשות אמיתיות: ${num(last.real)} ב${MN[last.m] || ''} מול ${num(p.real)} ב${MN[p.m] || ''}`, 'הכחשה אמיתית = הבנק החזיר ללקוחה ולא צ׳ארג׳בלאסט. זה מה שבאמת פוגע בנו. באוקטובר היו 6, ומאז זה יורד.']);
+    notes.push([`חידושים שנכשלו: ${num(last.s.fail_new)} עד עכשיו מול ${num(p.s.fail_new)} בחודש הקודם`, `בקצב הזה החודש ייגמר בכ-${num(last.s.fail_new * (last.n < last.full ? last.f : 1))}.`]);
+  }
+  $('#monIns').innerHTML = notes.map(([a, b]) => `<div><b>${esc(a)}</b>${esc(b)}</div>`).join('');
+  fixes('rateWhy', [
+    [`ב${MN[last.m] || 'חודש הזה'} נפתחו ${num(last.dsp)} הכחשות, ו-${num(last.real)} מהן נשארו הפסד אמיתי`, `${num(last.s.auto_refund)} נסגרו דרך צ׳ארג׳בלאסט בהחזר אוטומטי של ויזה (RDR). זה עובד: הכסף חזר ללקוחה, אבל לא הפסדנו תיק ולא שילמנו עמלת הכחשה.`],
+    ['אז למה סטרייפ מראה מעל 1%?', 'ב-RDR ההכחשה כבר נפתחה בבנק, וצ׳ארג׳בלאסט סוגר אותה רק אחרי שנפתחה. סטרייפ מקבל אותה כהכחשה רגילה וסופר אותה בשיעור שלו. לפי מה שאני יודע, ויזה לא סופרת הכחשה שנסגרה ב-RDR בתוכנית הניטור שלה. את זה עוד צריך לאמת מול צ׳ארג׳בלאסט וסטרייפ, זה לא נבדק.'],
+    ['מה זה אומר בפועל', 'מול ויזה ומאסטרקארד המצב כנראה תקין: בבדיקות האחרונות צ׳ארג׳בלאסט הראה 0.00%. מול סטרייפ יש סיכון, כי השיעור שלהם מעל 1% והם יכולים לשים עלינו עין.'],
+    ['איך מורידים את זה באמת', '1. התראות מוקדמות בצ׳ארג׳בלאסט (Ethoca ו-CDRN): מגיעות לפני שההכחשה נפתחת, ואנחנו מחזירים לפני שזו הכחשה בכלל. 2. לעצור מנוי ביום ההכחשה, כדי שאותה לקוחה לא תכחיש שוב (8147 הכחישה 4 פעמים באותו יום, 1919 פעמיים). 3. הודעה 3 ימים לפני כל חידוש, כדי שלא תהיה לקוחה שלא מזהה את החיוב.'],
+  ]);
+}
+
+function caseStage(c) { const d = DEC[c.card]; if (d) return d.decision === 'approve' ? 'אישרת, ממתין לשליחה' : 'דחית'; return c.stage; }
+function renderCol() {
+  const cs = DATA.cases.filter(c => c.collect === 'מועמדת לגבייה');
+  const sent = DATA.cases.filter(c => c.timeline.length).length, paid = DATA.cases.filter(c => c.payments.length).length;
+  $('#col').innerHTML = `<div class="k">${metric('תיקים לגבייה', num(cs.length), '', nis(cs.reduce((s, c) => s + c.collect_amt, 0)) + ' בסך הכול.')}${metric('קיבלו הודעה', num(sent), '', 'המערכת במצב בדיקה ועוד לא שלחה.')}${metric('שילמו', num(paid), '', 'יעודכן ברגע שמישהי משלמת בקישור.')}</div>
+  <div class="lab">שלב לכל תיק</div><table class="tbl"><tr><th>לקוחה</th><th>סכום</th><th>שלב</th></tr>${cs.map(c => `<tr><td>${esc(c.card)} · ${esc(c.name)}</td><td>${nis(c.collect_amt)}</td><td>${esc(caseStage(c))}</td></tr>`).join('')}</table>
+  <p class="why" style="margin-top:10px">הסדר: הודעה ראשונה (מאושרת) ← תזכורת ביום 3 (מחכה לאישור) ← מכתב ביום 8 ← תזכורת אחרונה ← סגירה. עוצרים מיד על טענת הונאה, עורך דין או ״תפסיקו״.</p>`;
+}
+function renderTodo() {
+  const t = [];
+  const wait = DATA.cases.filter(c => c.collect === 'מועמדת לגבייה' && !DEC[c.card]);
+  if (wait.length) t.push(`${wait.length} תיקי גבייה מחכים לאישור או דחייה שלך (בתיקים למטה).`);
+  t.push('הודעה 2 בגבייה (תזכורת ביום 3) מחכה לאישור שלך על הנוסח.');
+  t.push('ערוץ השליחה: וואטסאפ רגיל של Lamura כמו אצל יאיר, או דונדי עם תבנית פתיחה.');
+  t.push('הוכחת מסירה מ-HFD לתיקים בלי ״נמסר״: צריך את אישורך להשתמש בטלפון של הלקוחה.');
+  const open = DATA.disputes.filter(d => d.kind === 'under_review' || d.kind === 'needs_response');
+  if (open.length) t.push(`${open.length} הכחשות עדיין בבירור בבנק. הכסף כבר הוחזר בהן, אין מה לעשות.`);
+  $('#todo').innerHTML = t.map((x, i) => `<div><span class="n">${i + 1}</span><span>${esc(x)}</span></div>`).join('');
+}
+function renderIns(cur) {
+  const all = stats(days.slice(-30));
+  const bank = all.why['הבנק חוסם חיוב חוזר'] || 0, bankAmt = all.whyAmt['הבנק חוסם חיוב חוזר'] || 0;
+  const nofunds = all.why['אין מספיק כסף'] || 0, nfAmt = all.whyAmt['אין מספיק כסף'] || 0;
+  const prevYes = DATA.cases.filter(c => c.preventable === 'כן'); const prevAmt = prevYes.reduce((s, c) => s + c.amt, 0);
+  const repeat = DATA.cases.filter(c => /ביום ההכחשה הראשונה/.test(c.prevent_how));
+  const ins = [
+    [`${num(bank)} חידושים ב-30 יום נחסמו ע״י הבנק (${nis(bankAmt)})`, 'כמעט כולם דביט של ויזה. ניסיון חוזר לא יעזור. הודעה ללקוחה עם קישור לעדכון כרטיס אשראי ביום הכישלון היא הדרך היחידה להחזיר אותם.'],
+    [`${num(nofunds)} נכשלו כי אין מספיק כסף (${nis(nfAmt)})`, 'אלה הכי קלים להחזיר: ניסיון נוסף אחרי ה-10 בחודש, כשנכנסת משכורת.'],
+    [`${prevYes.length} הכחשות היו נמנעות במענה פשוט (${nis(prevAmt)})`, 'ברובן הלקוחה ביקשה לבטל בכתב ולא ענו לה. מענה לבקשת ביטול תוך יום עולה פחות מכל הכחשה.'],
+    [`${repeat.length} לקוחות הכחישו שוב כי המנוי לא בוטל`, 'כלל קבוע: ביום שנפתחת הכחשה, המנוי נעצר מיד. זה מונע את ההכחשה השנייה והשלישית מאותה לקוחה.'],
+  ];
+  $('#ins').innerHTML = ins.map(([a, b]) => `<div><b>${esc(a)}</b>${esc(b)}</div>`).join('');
+}
+
+// תיקים
+let F = 'all'; const DEC = {};
+function renderCases() {
+  const list = DATA.cases.filter(c => F === 'all' || (F === 'col' && c.collect === 'מועמדת לגבייה') || (F === 'prev' && c.preventable === 'כן') || (F === 'loss' && /הפסד/.test(c.outcome)));
+  const open = new Set([...document.querySelectorAll('.case.open')].map(e => e.dataset.card));
+  $('#cases').innerHTML = list.map(c => {
+    const pc = c.collect === 'מועמדת לגבייה' ? 'p-y' : /הפסד/.test(c.outcome) ? 'p-r' : 'p-g';
+    const tl = c.timeline.length ? c.timeline.map(e => `<div class="${e.ok ? 'ok' : e.bad ? 'bad' : ''}">${esc(e.what)}<em>${esc(e.when)}</em></div>`).join('') : '<div class="nx">עוד לא נשלחה הודעה</div>';
+    const d = DEC[c.card];
+    const actions = c.collect === 'מועמדת לגבייה' ? `<div class="act"><button class="b1" data-dec="approve" data-card="${esc(c.card)}">לאשר גבייה</button><button class="b2" data-dec="reject" data-card="${esc(c.card)}">לא לגבות</button></div>${d ? `<div class="dec">${d.decision === 'approve' ? '✓ אישרת' : '✕ דחית'} · ${esc(d.when)}. ההודעה לא יוצאת לפני שהערוץ מוכן והמערכת עוברת לשליחה אמיתית.</div>` : ''}` : '';
+    return `<div class="case ${open.has(c.card) ? 'open' : ''}" data-card="${esc(c.card)}"><button data-open="${esc(c.card)}"><span class="nm">${esc(c.name)} · ${esc(c.card)}</span><span class="pill ${pc}">${esc(c.collect === 'מועמדת לגבייה' ? 'לגבייה' : c.outcome.split(',')[0])}</span><span class="mt">${nis(c.amt)} · ${esc(c.reason)} · ${esc(c.dispute_date === '2026-09-01' ? 'לפני 1/10' : fdate(c.dispute_date))} · ${esc(c.orders)}</span></button>
+    <div class="body"><div class="two"><div><div class="lab">מה קרה</div><div>${esc(c.story)}</div><div class="lab">היה אפשר למנוע? ${esc(c.preventable)}</div><div class="prev" style="background:${c.preventable === 'כן' ? 'var(--reds)' : 'var(--bg)'}">${esc(c.prevent_how)}</div>
+    <div class="lab">גבייה</div><div>${esc(c.collect)}${c.collect_why ? ' · ' + esc(c.collect_why) : ''}${c.collect_amt ? ' · ' + nis(c.collect_amt) : ''}</div>${actions}</div>
+    <div><div class="lab">ציר הגבייה</div><div class="tl">${tl}</div>
+    <div class="chat"><div class="lab" style="margin-top:0">לכתוב לי על ${esc(c.name)}</div><div class="msgs" id="m-case-${esc(c.card)}"></div><div class="cin"><textarea id="t-case-${esc(c.card)}" rows="1" placeholder="מה לעשות איתה? מה בדיוק כתבה?"></textarea><button class="b1" data-send="case-${esc(c.card)}">שליחה</button></div></div></div></div></div></div>`;
+  }).join('') || '<div class="empty">אין תיקים בסינון הזה.</div>';
+  list.forEach(c => paint('case-' + c.card));
+}
+
+// צ'אט: כל הודעה נשמרת, והתשובה המיידית מגיעה מ-Claude לפי נתוני הדף
+const THREADS = {}; let db = null, sample = null, drawerThread = 'general';
+const CTX = {
+  todo: () => ({ section: 'מחכה לך היום', items: [...document.querySelectorAll('#todo div')].map(e => e.textContent) }),
+  money: () => ({ section: 'הכסף', period: PNAME[P], current: stats(range(P)), previous: stats(range(P, 1)) }),
+  rate: () => ({ section: 'שיעור ההכחשות ולמה הוא גבוה', rate: DATA.rate, disputes: DATA.disputes, by_month_brand: DATA.brand_month, explanation: $('#rateWhy').textContent }),
+  subs: () => ({ section: 'מנויים', period: PNAME[P], current: stats(range(P)), previous: stats(range(P, 1)), last30: range(30).map(x => [x.d, x.new_subs || 0, x.renew_ok || 0, x.fail_new || 0]) }),
+  dec: () => ({ section: 'כרטיסים שלא עברו', period: PNAME[P], reasons: stats(range(P)).why, amounts: stats(range(P)).whyAmt, recovered: stats(range(P)).whyRec, meaning: DATA.reasons, recent: DATA.fails.slice(-60) }),
+  col: () => ({ section: 'גבייה', cases: DATA.cases.filter(c => c.collect === 'מועמדת לגבייה'), decisions: DEC }),
+  cases: () => ({ section: 'כל התיקים', cases: DATA.cases }),
+  month: () => ({ section: 'חודש מול חודש', months: monthRows().map(r => ({ month: r.m, days_counted: r.n, charges: r.ch, stripe_disputes: r.dsp, real_disputes: r.real, ...r.s })) }),
+  ins: () => ({ section: 'מסקנות', text: $('#ins').textContent, last30: stats(days.slice(-30)) }),
+};
+const TITLES = { general: "צ'אט כללי", todo: 'על מה שמחכה לך', money: 'על הכסף', rate: 'על שיעור ההכחשות', subs: 'על המנויים', dec: 'על כרטיסים שלא עברו', col: 'על הגבייה', cases: 'על כל התיקים', ins: 'על המסקנות', month: 'על חודש מול חודש' };
+const CHIPS = { general: ['מה הכי דחוף היום?', 'כמה הפסדנו החודש ולמה?', 'מה היה עוצר את רוב ההכחשות?'], money: ['מה הגדיל את ההפסד?', 'איך להחזיר את הכרטיסים שנכשלו?'], dec: ['מה עושים עם החסימות של הבנק?', 'כמה אפשר להחזיר?'], subs: ['למה החידושים ירדו?', 'מה אחוז החידוש הטוב?'], cases: ['מי הכי שווה לגבות?', 'איזה כלל היה מונע הכי הרבה?'], col: ['מה ההודעה הראשונה אומרת?', 'מתי נתחיל לשלוח?'], rate: ['למה השיעור גבוה אם יש צ׳ארג׳בלאסט?', 'כמה רחוק אנחנו מהגבול?'], todo: ['מה הכי דחוף מתוך זה?'], ins: ['במה להתחיל?'], month: ['מה השתפר ומה הורע?', 'מה הכי חשוב לתקן בינואר?'] };
+
+function ctxFor(t) { if (t.startsWith('case-')) { const c = DATA.cases.find(x => 'case-' + x.card === t); return { section: 'תיק הכחשה', case: c, decision: DEC[c?.card] || null, disputes: DATA.disputes.filter(d => d.l4 === c?.card) }; } return (CTX[t] || (() => ({ section: 'כללי', last7: stats(range(7)), last30: stats(days.slice(-30)), rate: DATA.rate, cases: DATA.cases.map(c => ({ card: c.card, name: c.name, amt: c.amt, outcome: c.outcome, preventable: c.preventable, collect: c.collect })) })))(); }
+
+function paint(t) {
+  const el = document.getElementById('m-' + t) || (t === drawerThread && $('#drw').classList.contains('on') ? $('#m-drawer') : null);
+  const targets = [document.getElementById('m-' + t)]; if (t === drawerThread && $('#drw').classList.contains('on')) targets.push($('#m-drawer'));
+  targets.filter(Boolean).forEach(box => {
+    const ms = THREADS[t] || [];
+    box.innerHTML = '';
+    if (!ms.length) { const p = document.createElement('p'); p.className = 'sys'; p.textContent = 'עוד אין הודעות כאן.'; box.appendChild(p); }
+    ms.forEach(m => { const p = document.createElement('p'); p.className = m.role === 'user' ? 'me' : m.role === 'sys' ? 'sys' : 'ai'; p.textContent = m.text; box.appendChild(p); });
+    box.scrollTop = box.scrollHeight;
+  });
+}
+function chipsInto(el, t) { el.innerHTML = ''; (CHIPS[t] || []).forEach(q => { const b = document.createElement('button'); b.textContent = q; b.onclick = () => send(t, q); el.appendChild(b); }); }
+
+async function save(t, role, text) {
+  const m = { thread: t, role, text, at: new Date().toISOString() };
+  (THREADS[t] = THREADS[t] || []).push(m); paint(t);
+  if (db) { try { await db.doc('chat/' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7)).set(m); } catch (e) {} }
+  if (EXT && role === 'user') { try { await rpc('board_say', { p_key: KEY, p_thread: t, p_body: text }); } catch (e) { (THREADS[t] = THREADS[t] || []).push({ thread: t, role: 'sys', text: 'לא נשמר, אין חיבור. נסה שוב.' }); paint(t); } }
+  return m;
+}
+const SYS = `אתה העוזר של תומר, הבעלים של Lamura (מותג סבון הבהרה שנמכר במנוי חודשי בישראל). אתה עונה בתוך דף הבוקר שלו על גבייה, הכחשות ומנויים.
+חוקים: עברית בלבד, קצר ופשוט (עד 5 משפטים), בלי מקף ארוך, בלי טבלאות. קודם התשובה, אחר כך הסיבה. מספרים רק מתוך הנתונים שקיבלת. אם משהו לא בנתונים (למשל מה הלקוחה כתבה בוואטסאפ), תגיד במפורש שאין לך את זה בדף ושתבדוק את זה בבוקר בצ'אט עם הגישה המלאה.
+אסור להבטיח שנשלחה הודעה, שבוצע חיוב, החזר או ביטול: מהדף אי אפשר לבצע כלום. אפשר להמליץ.
+כללי הגבייה של תומר: גובים רק ממי שהכחישה, הפסדנו, ולא קיבלה החזר. מי שביקשה לבטל ולא נענתה, גובים רק על הכחשה שקדמה לבקשה. בלי הנחות. עוצרים על טענת הונאה, עורך דין או ״תפסיקו״. שולחים מהוואטסאפ של Lamura.`;
+async function send(t, textArg) {
+  const ta = document.getElementById('t-' + (t === drawerThread && textArg === undefined && document.activeElement?.id === 't-drawer' ? 'drawer' : t)) || $('#t-drawer');
+  const text = (textArg ?? ta.value).trim(); if (!text) return; if (textArg === undefined) ta.value = '';
+  await save(t, 'user', text);
+  if (!sample) { (THREADS[t] = THREADS[t] || []).push({ thread: t, role: 'sys', text: EXT ? 'נשמר. אענה לך כאן בבוקר, או מוקדם יותר אם תכתוב לי בצ\'אט ״תענה בדף״.' : 'נשמר. אענה לך על זה בבוקר בצ\'אט.' }); paint(t); return; }
+  const hist = (THREADS[t] || []).filter(m => m.role !== 'sys').slice(-10).map(m => ({ role: m.role === 'user' ? 'user' : 'assistant', content: m.text }));
+  hist[hist.length - 1] = { role: 'user', content: SYS + '\n\nהנתונים בדף (JSON):\n' + JSON.stringify(ctxFor(t)).slice(0, 60000) + '\n\nהשאלה של תומר: ' + text };
+  const live = { thread: t, role: 'ai', text: 'חושב...' }; (THREADS[t] = THREADS[t] || []).push(live); paint(t);
+  try {
+    const r = await sample(hist, { modelTier: 'default', cache: false, onText: ({ text }) => { live.text = text; paint(t); } });
+    live.text = r.text; THREADS[t].pop(); await save(t, 'ai', r.text);
+  } catch (e) {
+    THREADS[t].pop(); paint(t);
+    await save(t, 'sys', e?.code === 'rate_limited' ? 'יותר מדי שאלות ברצף, נסה שוב עוד דקה. השאלה נשמרה.' : 'לא הצלחתי לענות כאן. השאלה נשמרה ואענה עליה בבוקר.');
+  }
+}
+function openDrawer(t) { drawerThread = t; $('#dtitle').textContent = TITLES[t] || (t.startsWith('case-') ? 'על ' + (DATA.cases.find(c => 'case-' + c.card === t)?.name || '') : "צ'אט"); chipsInto($('#dchips'), t); $('#drw').classList.add('on'); paint(t); setTimeout(() => $('#t-drawer').focus(), 50); }
+
+document.addEventListener('click', async e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.p) { P = +b.dataset.p; document.querySelectorAll('#per button').forEach(x => x.classList.toggle('on', x === b)); render(); }
+  if (b.dataset.f) { F = b.dataset.f; document.querySelectorAll('#flt button').forEach(x => x.classList.toggle('on', x === b)); renderCases(); }
+  if (b.dataset.open) { b.closest('.case').classList.toggle('open'); }
+  if (b.dataset.ask) openDrawer(b.dataset.ask);
+  if (b.dataset.send) send(b.dataset.send === 'drawer' ? drawerThread : b.dataset.send);
+  if (b.dataset.dec) {
+    const card = b.dataset.card, decision = b.dataset.dec; const d = { card, decision, when: new Date().toLocaleString('he-IL', { dateStyle: 'short', timeStyle: 'short' }) };
+    DEC[card] = d; renderCases(); renderCol(); renderTodo();
+    if (db) { try { await db.doc('decisions/' + card).set(d); } catch (err) {} }
+    if (EXT) { try { await rpc('board_say', { p_key: KEY, p_thread: 'dec-' + card, p_body: decision }); } catch (err) {} }
+    save('case-' + card, 'sys', decision === 'approve' ? 'אישרת לגבות. נרשם.' : 'בחרת לא לגבות. נרשם.');
+  }
+});
+document.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && e.target.matches('.cin textarea')) { e.preventDefault(); e.target.nextElementSibling.click(); } if (e.key === 'Escape') $('#drw').classList.remove('on'); });
+$('#fab').onclick = () => openDrawer('general');
+$('#dclose').onclick = () => $('#drw').classList.remove('on');
+
+$('#foot').textContent = 'מקורות: סטרייפ (חיובים, הכחשות, החזרים מ-1/10), תיקי ההכחשה שנבדקו במייל ובשופיפיי. נבנה מחדש כל בוקר.';
+function start() { days = DATA.days.slice(0, -1); render(); renderCases(); chipsInto($('#chipsG'), 'general'); paint('general'); }
+
+// מצב חיצוני: הנתונים מוצפנים בסופאבייס, והמפתח מגיע בקישור האישי (אחרי #) ונשמר רק במכשיר
+const SB_URL = 'https://iamewbkcqpdnaakheadv.supabase.co', SB_ANON = 'sb_publishable_b_08RdbyZKBEOkd-97-eWw_wxTWuh5u';
+let KEY = '';
+async function rpc(fn, body) {
+  const r = await fetch(SB_URL + '/rest/v1/rpc/' + fn, { method: 'POST', headers: { apikey: SB_ANON, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  if (!r.ok) throw new Error(r.status === 400 || r.status === 401 ? 'denied' : 'net');
+  return r.json();
+}
+async function decrypt(b64, key) {
+  const raw = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
+  const k = await crypto.subtle.importKey('raw', await crypto.subtle.digest('SHA-256', new TextEncoder().encode(key)), 'AES-GCM', false, ['decrypt']);
+  const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: raw.slice(0, 12) }, k, raw.slice(12));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+function lock(msg) { document.querySelector('main').style.display = 'none'; $('#fab').style.display = 'none'; $('#hello').textContent = msg; }
+async function loadExt() {
+  const m = location.hash.match(/k=([A-Za-z0-9_-]+)/);
+  if (m) { KEY = m[1]; try { localStorage.setItem('lamKey', KEY); } catch (e) {} history.replaceState(null, '', location.pathname); }
+  else { try { KEY = localStorage.getItem('lamKey') || ''; } catch (e) {} }
+  if (!KEY) { lock('צריך להיכנס מהקישור האישי שנשלח אליך. אחרי פעם אחת המכשיר זוכר אותו.'); return; }
+  $('#hello').textContent = 'טוען...';
+  try {
+    const r = await rpc('board_get', { p_key: KEY });
+    DATA = await decrypt(r.blob, KEY);
+    (r.chat || []).forEach(c => {
+      if (c.thread.startsWith('dec-')) { DEC[c.thread.slice(4)] = { card: c.thread.slice(4), decision: c.body, when: new Date(c.at).toLocaleString('he-IL', { dateStyle: 'short', timeStyle: 'short' }) }; return; }
+      (THREADS[c.thread] = THREADS[c.thread] || []).push({ thread: c.thread, role: c.role, text: c.body, at: c.at });
+    });
+    start();
+  } catch (e) {
+    if (e.message === 'denied') { try { localStorage.removeItem('lamKey'); } catch (x) {} lock('הקישור לא תקף. תפתח שוב את הקישור האחרון שקיבלת.'); }
+    else lock('אין חיבור כרגע. תנסה לרענן עוד רגע.');
+  }
+}
+if (EXT) loadExt(); else start();
+
+if (!EXT) (async () => {
+  sample = await claude.use('sample').catch(() => null);
+  db = await claude.use('db').catch(() => null);
+  if (!db) return;
+  try {
+    const ds = await db.collection('decisions').get(); ds.docs.forEach(s => { const v = s.data(); DEC[v.card] = v; });
+    const cs = await db.collection('chat').orderBy('at').get();
+    Object.keys(THREADS).forEach(k => delete THREADS[k]);
+    cs.docs.forEach(s => { const m = s.data(); (THREADS[m.thread] = THREADS[m.thread] || []).push(m); });
+    renderCases(); renderCol(); renderTodo(); paint('general');
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>
